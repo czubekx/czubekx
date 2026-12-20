@@ -2,15 +2,15 @@
 
 # Hello, I'm L 👋
 
-### Chaitanya · Learning by observing, investigating, and questioning assumptions.
+### L · Learning by observing, investigating, and questioning assumptions.
 
 [Evidence File](https://github.com/czubekx) · [Case Files](https://github.com/czubekx?tab=repositories)
 
 </div>
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=czubekx&show_icons=true&theme=tokyonight&hide_border=true" alt="Chaitanya's GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=czubekx&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used languages in Chaitanya's public repositories" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=czubekx&custom_title=L%27s%20Case%20Stats&show_icons=true&theme=tokyonight&hide_border=true" alt="L's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=czubekx&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used languages in L's public repositories" />
 </p>
 
 <p align="center">
