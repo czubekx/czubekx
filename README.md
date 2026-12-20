@@ -1,6 +1,6 @@
 <div align="center">
 
-#  I'm L 👋
+#  I'm 𝔩
 
 ### L · Learning by observing, investigating, and questioning assumptions.
 
@@ -25,9 +25,9 @@ I am learning software development by treating each problem like a case. I gathe
 
 A small detail can change the whole investigation. In code, that detail might be one function, one condition, or one line in a log.
 
-- 🌱 **Currently investigating:** Git, GitHub, Python/Django, and TypeScript
-- 🔧 **Recent case:** Added backend health and readiness checks to **AlgoQuest**
-- 📚 **Method:** Build a theory, test it, study the result, and revise the theory when the evidence disagrees
+- ⭐︎ **Currently investigating:** Git, GitHub, Python/Django, and TypeScript
+- ⭐︎ **Recent case:** Added backend health and readiness checks to **AlgoQuest**
+- ⭐︎ **Method:** Build a theory, test it, study the result, and revise the theory when the evidence disagrees
 
 ## Investigation Tracks
 
