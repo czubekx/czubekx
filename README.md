@@ -17,6 +17,10 @@
   <img src="./assets/anime-loop.gif" width="320" alt="Looping anime scene" />
 </p>
 
+<p align="center">
+  <img src="./assets/death-note.jpg" width="600" alt="L from Death Note beside a quote about changing the world" />
+</p>
+
 ---
 
 ## Profile
@@ -50,14 +54,6 @@ A small detail can change the whole investigation. In code, that detail might be
 I am studying how software moves from a local machine to a working application: how the backend responds, how services communicate, and how a deployment can tell whether everything is ready.
 
 The objective is simple: understand each step well enough to explain why it works.
-
-## Contribution Evidence
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/czubekx/czubekx/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/czubekx/czubekx/output/github-contribution-grid-snake.svg" />
-  <img alt="A snake animation moving across my GitHub contribution graph" src="https://raw.githubusercontent.com/czubekx/czubekx/output/github-contribution-grid-snake.svg" />
-</picture>
 
 ## Working Theory
 
