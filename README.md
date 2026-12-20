@@ -13,6 +13,10 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=czubekx&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used languages in Chaitanya's public repositories" />
 </p>
 
+<p align="center">
+  <img src="./assets/anime-loop.gif" width="320" alt="Looping anime scene" />
+</p>
+
 ---
 
 ## About me
