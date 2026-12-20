@@ -17,10 +17,6 @@
   <img src="./assets/anime-loop.gif" width="320" alt="Looping anime scene" />
 </p>
 
-<p align="center">
-  <img src="./assets/death-note.jpg" width="600" alt="L from Death Note beside a quote about changing the world" />
-</p>
-
 ---
 
 ## Profile
@@ -60,6 +56,10 @@ The objective is simple: understand each step well enough to explain why it work
 > A solution is only convincing when it survives a test.
 
 I prefer to ask one more question, inspect one more detail, and understand the cause instead of stopping at the first answer that appears correct.
+
+<p align="center">
+  <img src="./assets/death-note.jpg" width="600" alt="L from Death Note beside a quote about changing the world" />
+</p>
 
 ---
 
