@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hello, I'm L 👋
+#  I'm L 👋
 
 ### L · Learning by observing, investigating, and questioning assumptions.
 
