@@ -21,14 +21,14 @@
 
 ## Profile
 
-I am learning software development by treating each problem like a case. I gather the evidence, examine how the parts connect, and test possible explanations before deciding what works.
+ℑ 𝔞𝔪 𝔩𝔢𝔞𝔯𝔫𝔦𝔫𝔤 𝔰𝔬𝔣𝔱𝔴𝔞𝔯𝔢 𝔡𝔢𝔳𝔢𝔩𝔬𝔭𝔪𝔢𝔫𝔱 𝔟𝔶 𝔱𝔯𝔢𝔞𝔱𝔦𝔫𝔤 𝔢𝔞𝔠𝔥 𝔭𝔯𝔬𝔟𝔩𝔢𝔪 𝔩𝔦𝔨𝔢 𝔞 𝔠𝔞𝔰𝔢. ℑ 𝔤𝔞𝔱𝔥𝔢𝔯 𝔱𝔥𝔢 𝔢𝔳𝔦𝔡𝔢𝔫𝔠𝔢, 𝔢𝔵𝔞𝔪𝔦𝔫𝔢 𝔥𝔬𝔴 𝔱𝔥𝔢 𝔭𝔞𝔯𝔱𝔰 𝔠𝔬𝔫𝔫𝔢𝔠𝔱, 𝔞𝔫𝔡 𝔱𝔢𝔰𝔱 𝔭𝔬𝔰𝔰𝔦𝔟𝔩𝔢 𝔢𝔵𝔭𝔩𝔞𝔫𝔞𝔱𝔦𝔬𝔫𝔰 𝔟𝔢𝔣𝔬𝔯𝔢 𝔡𝔢𝔠𝔦𝔡𝔦𝔫𝔤 𝔴𝔥𝔞𝔱 𝔴𝔬𝔯𝔨𝔰.
 
-A small detail can change the whole investigation. In code, that detail might be one function, one condition, or one line in a log.
 
-- ⭐︎ **Currently investigating:** Git, GitHub, Python/Django, and TypeScript
-- ⭐︎ **Recent case:** Added backend health and readiness checks to **AlgoQuest**
-- ⭐︎ **Method:** Build a theory, test it, study the result, and revise the theory when the evidence disagrees
+𝔄 𝔰𝔪𝔞𝔩𝔩 𝔡𝔢𝔱𝔞𝔦𝔩 𝔠𝔞𝔫 𝔠𝔥𝔞𝔫𝔤𝔢 𝔱𝔥𝔢 𝔴𝔥𝔬𝔩𝔢 𝔦𝔫𝔳𝔢𝔰𝔱𝔦𝔤𝔞𝔱𝔦𝔬𝔫. ℑ𝔫 𝔠𝔬𝔡𝔢, 𝔱𝔥𝔞𝔱 𝔡𝔢𝔱𝔞𝔦𝔩 𝔪𝔦𝔤𝔥𝔱 𝔟𝔢 𝔬𝔫𝔢 𝔣𝔲𝔫𝔠𝔱𝔦𝔬𝔫, 𝔬𝔫𝔢 𝔠𝔬𝔫𝔡𝔦𝔱𝔦𝔬𝔫, 𝔬𝔯 𝔬𝔫𝔢 𝔩𝔦𝔫𝔢 𝔦𝔫 𝔞 𝔩𝔬𝔤. 
 
+⭐︎ ℭ𝔲𝔯𝔯𝔢𝔫𝔱𝔩𝔶 𝔦𝔫𝔳𝔢𝔰𝔱𝔦𝔤𝔞𝔱𝔦𝔫𝔤: 𝔊𝔦𝔱, 𝔊𝔦𝔱ℌ𝔲𝔟, 𝔓𝔶𝔱𝔥𝔬𝔫/𝔇𝔧𝔞𝔫𝔤𝔬, 𝔞𝔫𝔡 𝔗𝔶𝔭𝔢𝔖𝔠𝔯𝔦𝔭𝔱 
+⭐︎ ℜ𝔢𝔠𝔢𝔫𝔱 𝔠𝔞𝔰𝔢: 𝔄𝔡𝔡𝔢𝔡 𝔟𝔞𝔠𝔨𝔢𝔫𝔡 𝔥𝔢𝔞𝔩𝔱𝔥 𝔞𝔫𝔡 𝔯𝔢𝔞𝔡𝔦𝔫𝔢𝔰𝔰 𝔠𝔥𝔢𝔠𝔨𝔰 𝔱𝔬 𝔄𝔩𝔤𝔬𝔔𝔲𝔢𝔰𝔱 
+⭐︎ 𝔐𝔢𝔱𝔥𝔬𝔡: 𝔅𝔲𝔦𝔩𝔡 𝔞 𝔱𝔥𝔢𝔬𝔯𝔶, 𝔱𝔢𝔰𝔱 𝔦𝔱, 𝔰𝔱𝔲𝔡𝔶 𝔱𝔥𝔢 𝔯𝔢𝔰𝔲𝔩𝔱,𝔞𝔫𝔡 𝔯𝔢𝔳𝔦𝔰𝔢 𝔱𝔥𝔢 𝔱𝔥𝔢𝔬𝔯𝔶 𝔴𝔥𝔢𝔫 𝔱𝔥𝔢 𝔢𝔳𝔦𝔡𝔢𝔫𝔠𝔢 𝔡𝔦𝔰𝔞𝔤𝔯𝔢𝔢𝔰
 ## Investigation Tracks
 
 <p>
